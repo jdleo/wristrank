@@ -10418,5 +10418,3235 @@
   "tier": 1,
   "img": "/watches/seiko-solar-line.jpg",
   "source": "chrono24-family-median"
+ },
+ {
+  "id": "jaeger-lecoultre-master-ultra-thin-date-q1238420",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Master Ultra Thin Date",
+  "ref": "Q1238420",
+  "price": 9253,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-master-ultra-thin-date-q1238420.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-reverso-duoface-q3848422",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Reverso Duoface",
+  "ref": "Q3848422",
+  "price": 11609,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-reverso-duoface-q3848422.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-master-ultra-thin-r-serve-de-marche-q13",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Master Ultra Thin R\u00e9serve de Marche",
+  "ref": "Q1378420",
+  "price": 10897,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-master-ultra-thin-r-serve-de-marche-q13.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-polaris-q9008170",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Polaris",
+  "ref": "Q9008170",
+  "price": 9395,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-polaris-q9008170.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-reverso-duoface-q3988482",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Reverso Duoface",
+  "ref": "Q3988482",
+  "price": 11743,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-reverso-duoface-q3988482.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-polaris-q9068670",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Polaris",
+  "ref": "Q9068670",
+  "price": 7992,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-polaris-q9068670.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-master-ultra-thin-moon-q1368480",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Master Ultra Thin Moon",
+  "ref": "Q1368480",
+  "price": 12077,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-master-ultra-thin-moon-q1368480.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-master-control-date-q4018420",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Master Control Date",
+  "ref": "Q4018420",
+  "price": 9086,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-master-control-date-q4018420.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-master-ultra-thin-moon-q1368471",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Master Ultra Thin Moon",
+  "ref": "Q1368471",
+  "price": 11617,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-master-ultra-thin-moon-q1368471.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-polaris-q9008180",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Polaris",
+  "ref": "Q9008180",
+  "price": 8628,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-polaris-q9008180.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-polaris-q9008480",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Polaris",
+  "ref": "Q9008480",
+  "price": 8261,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-polaris-q9008480.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-master-ultra-thin-perpetual-q1302520",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Master Ultra Thin Perpetual",
+  "ref": "Q1302520",
+  "price": 32075,
+  "tier": 5,
+  "img": "/watches/jaeger-lecoultre-master-ultra-thin-perpetual-q1302520.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-reverso-q3978430",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Reverso",
+  "ref": "Q3978430",
+  "price": 9891,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-reverso-q3978430.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-master-ultra-thin-moon-q1368470",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Master Ultra Thin Moon",
+  "ref": "Q1368470",
+  "price": 7856,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-master-ultra-thin-moon-q1368470.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-master-geographic-q4128420",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Master Geographic",
+  "ref": "Q4128420",
+  "price": 14373,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-master-geographic-q4128420.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-180-1-99",
+  "brand": "Jaeger-LeCoultre",
+  "model": "",
+  "ref": "180.1.99",
+  "price": 16677,
+  "tier": 5,
+  "img": "/watches/jaeger-lecoultre-180-1-99.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-reverso-classique-q2518540",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Reverso Classique",
+  "ref": "Q2518540",
+  "price": 6498,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-reverso-classique-q2518540.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-reverso-q2608440",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Reverso",
+  "ref": "Q2608440",
+  "price": 7319,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-reverso-q2608440.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-polaris-q9028480",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Polaris",
+  "ref": "Q9028480",
+  "price": 11769,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-polaris-q9028480.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-polaris-q9028471",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Polaris",
+  "ref": "Q9028471",
+  "price": 13227,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-polaris-q9028471.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-reverso-q3978480",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Reverso",
+  "ref": "Q3978480",
+  "price": 8676,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-reverso-q3978480.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-master-compressor-chronograph-146-8-25",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Master Compressor Chronograph",
+  "ref": "146.8.25",
+  "price": 6849,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-master-compressor-chronograph-146-8-25.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-reverso-290-8-60",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Reverso",
+  "ref": "290.8.60",
+  "price": 6326,
+  "tier": 4,
+  "img": "/watches/jaeger-lecoultre-reverso-290-8-60.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "jaeger-lecoultre-reverso-duoface-q3918420",
+  "brand": "Jaeger-LeCoultre",
+  "model": "Reverso Duoface",
+  "ref": "Q3918420",
+  "price": 18074,
+  "tier": 5,
+  "img": "/watches/jaeger-lecoultre-reverso-duoface-q3918420.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-royal-oak-15500st-oo-1220st-02",
+  "brand": "Audemars Piguet",
+  "model": "Royal Oak",
+  "ref": "15500ST.OO.1220ST.02",
+  "price": 47022,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-royal-oak-15500st-oo-1220st-02.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-royal-oak-offshore-chronograph-26420so-o",
+  "brand": "Audemars Piguet",
+  "model": "Royal Oak Offshore Chronograph",
+  "ref": "26420SO.OO.A600CA.01",
+  "price": 52220,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-royal-oak-offshore-chronograph-26420so-o.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-royal-oak-offshore-chronograph-26420so-o-2",
+  "brand": "Audemars Piguet",
+  "model": "Royal Oak Offshore Chronograph",
+  "ref": "26420SO.OO.A002CA.01",
+  "price": 45896,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-royal-oak-offshore-chronograph-26420so-o-2.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-royal-oak-14790st",
+  "brand": "Audemars Piguet",
+  "model": "Royal Oak",
+  "ref": "14790ST",
+  "price": 37300,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-royal-oak-14790st.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-royal-oak-selfwinding-15400st-oo-1220st--2",
+  "brand": "Audemars Piguet",
+  "model": "Royal Oak Selfwinding",
+  "ref": "15400st.oo.1220st.01",
+  "price": 42895,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-royal-oak-selfwinding-15400st-oo-1220st--2.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-royal-oak-offshore-chronograph-26420ti-o",
+  "brand": "Audemars Piguet",
+  "model": "Royal Oak Offshore Chronograph",
+  "ref": "26420TI.OO.A027CA.01",
+  "price": 44995,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-royal-oak-offshore-chronograph-26420ti-o.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-royal-oak-offshore-diver-15720st-oo-a027",
+  "brand": "Audemars Piguet",
+  "model": "Royal Oak Offshore Diver",
+  "ref": "15720ST.OO.A027CA.01",
+  "price": 34419,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-royal-oak-offshore-diver-15720st-oo-a027.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-code-11-59-26393nb-oo-a002kb-01",
+  "brand": "Audemars Piguet",
+  "model": "Code 11.59",
+  "ref": "26393NB.OO.A002KB.01",
+  "price": 45902,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-code-11-59-26393nb-oo-a002kb-01.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-code-11-59-15210bc-oo-a500kb-01",
+  "brand": "Audemars Piguet",
+  "model": "Code 11.59",
+  "ref": "15210BC.OO.A500KB.01",
+  "price": 32500,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-code-11-59-15210bc-oo-a500kb-01.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-code-11-59-26393nr-oo-a002kb-01",
+  "brand": "Audemars Piguet",
+  "model": "Code 11.59",
+  "ref": "26393NR.OO.A002KB.01",
+  "price": 45299,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-code-11-59-26393nr-oo-a002kb-01.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-huiti-me-25644",
+  "brand": "Audemars Piguet",
+  "model": "Huiti\u00e8me",
+  "ref": "25644",
+  "price": 12051,
+  "tier": 4,
+  "img": "/watches/audemars-piguet-huiti-me-25644.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-millenary-4101-15350st-oo-d002cr-01",
+  "brand": "Audemars Piguet",
+  "model": "Millenary 4101",
+  "ref": "15350ST.OO.D002CR.01",
+  "price": 16719,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-millenary-4101-15350st-oo-d002cr-01.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-millenary-25720",
+  "brand": "Audemars Piguet",
+  "model": "Millenary",
+  "ref": "25720",
+  "price": 43513,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-millenary-25720.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-code-11-59-26394or-oo-d321cr-01",
+  "brand": "Audemars Piguet",
+  "model": "Code 11.59",
+  "ref": "26394OR.OO.D321CR.01",
+  "price": 87900,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-code-11-59-26394or-oo-d321cr-01.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-code-11-59-26393bc-oo-a002kb-01",
+  "brand": "Audemars Piguet",
+  "model": "Code 11.59",
+  "ref": "26393BC.OO.A002KB.01",
+  "price": 44760,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-code-11-59-26393bc-oo-a002kb-01.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-jules-audemars-25859st",
+  "brand": "Audemars Piguet",
+  "model": "Jules Audemars",
+  "ref": "25859ST",
+  "price": 15494,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-jules-audemars-25859st.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-jules-audemars-15180or-oo-a088cr-01",
+  "brand": "Audemars Piguet",
+  "model": "Jules Audemars",
+  "ref": "15180OR.OO.A088CR.01",
+  "price": 17563,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-jules-audemars-15180or-oo-a088cr-01.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-code-11-59-26393cr-oo-a008kb-01",
+  "brand": "Audemars Piguet",
+  "model": "Code 11.59",
+  "ref": "26393CR.OO.A008KB.01",
+  "price": 42383,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-code-11-59-26393cr-oo-a008kb-01.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-code-11-59-15210st-oo-a348kb-01",
+  "brand": "Audemars Piguet",
+  "model": "Code 11.59",
+  "ref": "15210ST.OO.A348KB.01",
+  "price": 29900,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-code-11-59-15210st-oo-a348kb-01.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-jules-audemars-25685",
+  "brand": "Audemars Piguet",
+  "model": "Jules Audemars",
+  "ref": "25685",
+  "price": 11454,
+  "tier": 4,
+  "img": "/watches/audemars-piguet-jules-audemars-25685.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-jules-audemars-26390or-oo-d093cr-01",
+  "brand": "Audemars Piguet",
+  "model": "Jules Audemars",
+  "ref": "26390OR.OO.D093CR.01",
+  "price": 47570,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-jules-audemars-26390or-oo-d093cr-01.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "audemars-piguet-25657ba",
+  "brand": "Audemars Piguet",
+  "model": "",
+  "ref": "25657BA",
+  "price": 26655,
+  "tier": 5,
+  "img": "/watches/audemars-piguet-25657ba.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-overseas-dual-time-7900v-110a-b333",
+  "brand": "Vacheron Constantin",
+  "model": "Overseas Dual Time",
+  "ref": "7900V/110A-B333",
+  "price": 28206,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-overseas-dual-time-7900v-110a-b333.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-historiques-82035-000r-9359",
+  "brand": "Vacheron Constantin",
+  "model": "Historiques",
+  "ref": "82035/000R-9359",
+  "price": 27750,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-historiques-82035-000r-9359.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-overseas-47040-b01a-9093",
+  "brand": "Vacheron Constantin",
+  "model": "Overseas",
+  "ref": "47040/B01A-9093",
+  "price": 19783,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-overseas-47040-b01a-9093.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-overseas-42040",
+  "brand": "Vacheron Constantin",
+  "model": "Overseas",
+  "ref": "42040",
+  "price": 22888,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-overseas-42040.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-fiftysix-4600e-000r-b441",
+  "brand": "Vacheron Constantin",
+  "model": "Fiftysix",
+  "ref": "4600E/000R-B441",
+  "price": 24130,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-fiftysix-4600e-000r-b441.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-overseas-dual-time-47450-b01a-9226",
+  "brand": "Vacheron Constantin",
+  "model": "Overseas Dual Time",
+  "ref": "47450/B01A-9226",
+  "price": 21529,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-overseas-dual-time-47450-b01a-9226.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-fiftysix-4600e-000a-b487",
+  "brand": "Vacheron Constantin",
+  "model": "Fiftysix",
+  "ref": "4600E/000A-B487",
+  "price": 14699,
+  "tier": 4,
+  "img": "/watches/vacheron-constantin-fiftysix-4600e-000a-b487.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-fiftysix-4000e-000a-b548",
+  "brand": "Vacheron Constantin",
+  "model": "Fiftysix",
+  "ref": "4000E/000A-B548",
+  "price": 25246,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-fiftysix-4000e-000a-b548.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-fiftysix-4600e-000a-b442",
+  "brand": "Vacheron Constantin",
+  "model": "Fiftysix",
+  "ref": "4600E/000A-B442",
+  "price": 12950,
+  "tier": 4,
+  "img": "/watches/vacheron-constantin-fiftysix-4600e-000a-b442.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-overseas-chronograph-49150-000a-9745",
+  "brand": "Vacheron Constantin",
+  "model": "Overseas Chronograph",
+  "ref": "49150/000A-9745",
+  "price": 30439,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-overseas-chronograph-49150-000a-9745.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-overseas-42042-423a",
+  "brand": "Vacheron Constantin",
+  "model": "Overseas",
+  "ref": "42042/423A",
+  "price": 19599,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-overseas-42042-423a.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-overseas-47040-b01a-9094",
+  "brand": "Vacheron Constantin",
+  "model": "Overseas",
+  "ref": "47040/B01A-9094",
+  "price": 17471,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-overseas-47040-b01a-9094.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-overseas-dual-time-47450-000w-9511",
+  "brand": "Vacheron Constantin",
+  "model": "Overseas Dual Time",
+  "ref": "47450/000W-9511",
+  "price": 22428,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-overseas-dual-time-47450-000w-9511.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-fiftysix-4600e-110a-b487",
+  "brand": "Vacheron Constantin",
+  "model": "Fiftysix",
+  "ref": "4600E/110A-B487",
+  "price": 17233,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-fiftysix-4600e-110a-b487.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-patrimony-81180-000r-9159",
+  "brand": "Vacheron Constantin",
+  "model": "Patrimony",
+  "ref": "81180/000R-9159",
+  "price": 15276,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-patrimony-81180-000r-9159.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-historiques-4200h-222j-b935",
+  "brand": "Vacheron Constantin",
+  "model": "Historiques",
+  "ref": "4200H/222J-B935",
+  "price": 95240,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-historiques-4200h-222j-b935.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "vacheron-constantin-overseas-4500v-000r-b127",
+  "brand": "Vacheron Constantin",
+  "model": "Overseas",
+  "ref": "4500V/000R-B127",
+  "price": 38270,
+  "tier": 5,
+  "img": "/watches/vacheron-constantin-overseas-4500v-000r-b127.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-lange-1-116-032",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Lange 1",
+  "ref": "116.032",
+  "price": 40105,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-lange-1-116-032.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-odysseus-363-068",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Odysseus",
+  "ref": "363.068",
+  "price": 59500,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-odysseus-363-068.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-lange-1-101-032",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Lange 1",
+  "ref": "101.032",
+  "price": 28950,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-lange-1-101-032.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-lange-1-101-021",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Lange 1",
+  "ref": "101.021",
+  "price": 29261,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-lange-1-101-021.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-lange-1-109-032",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Lange 1",
+  "ref": "109.032",
+  "price": 37333,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-lange-1-109-032.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-odysseus-363-179",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Odysseus",
+  "ref": "363.179",
+  "price": 75900,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-odysseus-363-179.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-datograph-405-035",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Datograph",
+  "ref": "405.035",
+  "price": 96045,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-datograph-405-035.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-grand-lange-1-117-028",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Grand Lange 1",
+  "ref": "117.028",
+  "price": 35693,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-grand-lange-1-117-028.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-1815-234-026",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "1815",
+  "ref": "234.026",
+  "price": 29774,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-1815-234-026.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-datograph-410-025",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Datograph",
+  "ref": "410.025",
+  "price": 123538,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-datograph-410-025.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-richard-lange-232-032",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Richard Lange",
+  "ref": "232.032",
+  "price": 25217,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-richard-lange-232-032.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-lange-1-192-029",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Lange 1",
+  "ref": "192.029",
+  "price": 50637,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-lange-1-192-029.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "a-lange-s-hne-datograph-403-035",
+  "brand": "A. Lange & S\u00f6hne",
+  "model": "Datograph",
+  "ref": "403.035",
+  "price": 89251,
+  "tier": 5,
+  "img": "/watches/a-lange-s-hne-datograph-403-035.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-ezm-3-603-010",
+  "brand": "Sinn",
+  "model": "EZM 3",
+  "ref": "603.010",
+  "price": 2081,
+  "tier": 3,
+  "img": "/watches/sinn-ezm-3-603-010.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-356-356",
+  "brand": "Sinn",
+  "model": "356",
+  "ref": "356",
+  "price": 2364,
+  "tier": 3,
+  "img": "/watches/sinn-356-356.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-103-103",
+  "brand": "Sinn",
+  "model": "103",
+  "ref": "103",
+  "price": 3141,
+  "tier": 3,
+  "img": "/watches/sinn-103-103.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-303-303",
+  "brand": "Sinn",
+  "model": "303",
+  "ref": "303",
+  "price": 2230,
+  "tier": 3,
+  "img": "/watches/sinn-303-303.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-103-103-181",
+  "brand": "Sinn",
+  "model": "103",
+  "ref": "103.181",
+  "price": 4417,
+  "tier": 3,
+  "img": "/watches/sinn-103-103-181.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-142-142",
+  "brand": "Sinn",
+  "model": "142",
+  "ref": "142",
+  "price": 3323,
+  "tier": 3,
+  "img": "/watches/sinn-142-142.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-u1-1010-010",
+  "brand": "Sinn",
+  "model": "U1",
+  "ref": "1010.010",
+  "price": 2368,
+  "tier": 3,
+  "img": "/watches/sinn-u1-1010-010.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-103-103-201",
+  "brand": "Sinn",
+  "model": "103",
+  "ref": "103.201",
+  "price": 3884,
+  "tier": 3,
+  "img": "/watches/sinn-103-103-201.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-903-903",
+  "brand": "Sinn",
+  "model": "903",
+  "ref": "903",
+  "price": 4098,
+  "tier": 3,
+  "img": "/watches/sinn-903-903.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-156-156",
+  "brand": "Sinn",
+  "model": "156",
+  "ref": "156",
+  "price": 3880,
+  "tier": 3,
+  "img": "/watches/sinn-156-156.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-6000-6000",
+  "brand": "Sinn",
+  "model": "6000",
+  "ref": "6000",
+  "price": 3492,
+  "tier": 3,
+  "img": "/watches/sinn-6000-6000.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-157-157",
+  "brand": "Sinn",
+  "model": "157",
+  "ref": "157",
+  "price": 3030,
+  "tier": 3,
+  "img": "/watches/sinn-157-157.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-u1-1010",
+  "brand": "Sinn",
+  "model": "U1",
+  "ref": "1010",
+  "price": 2025,
+  "tier": 3,
+  "img": "/watches/sinn-u1-1010.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-556-556",
+  "brand": "Sinn",
+  "model": "556",
+  "ref": "556",
+  "price": 1359,
+  "tier": 2,
+  "img": "/watches/sinn-556-556.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "sinn-144-144",
+  "brand": "Sinn",
+  "model": "144",
+  "ref": "144",
+  "price": 2848,
+  "tier": 3,
+  "img": "/watches/sinn-144-144.jpg",
+  "source": "chrono24-ref-median"
+ },
+ {
+  "id": "grand-seiko-white-birch-hi-beat-slgh005",
+  "brand": "Grand Seiko",
+  "model": "White Birch Hi-Beat",
+  "ref": "SLGH005",
+  "price": 9100,
+  "tier": 4,
+  "img": "/watches/grand-seiko-white-birch-hi-beat-slgh005.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-shunbun-spring-drive-sbga413",
+  "brand": "Grand Seiko",
+  "model": "Shunbun Spring Drive",
+  "ref": "SBGA413",
+  "price": 6600,
+  "tier": 4,
+  "img": "/watches/grand-seiko-shunbun-spring-drive-sbga413.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-skyflake-sbga407",
+  "brand": "Grand Seiko",
+  "model": "Skyflake",
+  "ref": "SBGA407",
+  "price": 5800,
+  "tier": 3,
+  "img": "/watches/grand-seiko-skyflake-sbga407.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-winter-spring-drive-sbga415",
+  "brand": "Grand Seiko",
+  "model": "Winter Spring Drive",
+  "ref": "SBGA415",
+  "price": 6600,
+  "tier": 4,
+  "img": "/watches/grand-seiko-winter-spring-drive-sbga415.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-spring-drive-gmt-sbge255",
+  "brand": "Grand Seiko",
+  "model": "Spring Drive GMT",
+  "ref": "SBGE255",
+  "price": 6800,
+  "tier": 4,
+  "img": "/watches/grand-seiko-spring-drive-gmt-sbge255.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-spring-drive-gmt-green-sbge257",
+  "brand": "Grand Seiko",
+  "model": "Spring Drive GMT Green",
+  "ref": "SBGE257",
+  "price": 6800,
+  "tier": 4,
+  "img": "/watches/grand-seiko-spring-drive-gmt-green-sbge257.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-spring-drive-chronograph-sbgc201",
+  "brand": "Grand Seiko",
+  "model": "Spring Drive Chronograph",
+  "ref": "SBGC201",
+  "price": 7400,
+  "tier": 4,
+  "img": "/watches/grand-seiko-spring-drive-chronograph-sbgc201.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-spring-drive-chronograph-lion-sbgc231",
+  "brand": "Grand Seiko",
+  "model": "Spring Drive Chronograph Lion",
+  "ref": "SBGC231",
+  "price": 10600,
+  "tier": 4,
+  "img": "/watches/grand-seiko-spring-drive-chronograph-lion-sbgc231.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-hi-beat-gmt-mt-iwate-sbgj201",
+  "brand": "Grand Seiko",
+  "model": "Hi-Beat GMT Mt Iwate",
+  "ref": "SBGJ201",
+  "price": 7600,
+  "tier": 4,
+  "img": "/watches/grand-seiko-hi-beat-gmt-mt-iwate-sbgj201.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-hi-beat-mt-iwate-sbgh201",
+  "brand": "Grand Seiko",
+  "model": "Hi-Beat Mt Iwate",
+  "ref": "SBGH201",
+  "price": 6100,
+  "tier": 4,
+  "img": "/watches/grand-seiko-hi-beat-mt-iwate-sbgh201.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-shubun-hi-beat-sbgh273",
+  "brand": "Grand Seiko",
+  "model": "Shubun Hi-Beat",
+  "ref": "SBGH273",
+  "price": 6100,
+  "tier": 4,
+  "img": "/watches/grand-seiko-shubun-hi-beat-sbgh273.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-hi-beat-diver-sbgh289",
+  "brand": "Grand Seiko",
+  "model": "Hi-Beat Diver",
+  "ref": "SBGH289",
+  "price": 7300,
+  "tier": 4,
+  "img": "/watches/grand-seiko-hi-beat-diver-sbgh289.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-spring-drive-sbga201",
+  "brand": "Grand Seiko",
+  "model": "Spring Drive",
+  "ref": "SBGA201",
+  "price": 5200,
+  "tier": 3,
+  "img": "/watches/grand-seiko-spring-drive-sbga201.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-spring-drive-diver-sbga229",
+  "brand": "Grand Seiko",
+  "model": "Spring Drive Diver",
+  "ref": "SBGA229",
+  "price": 7100,
+  "tier": 4,
+  "img": "/watches/grand-seiko-spring-drive-diver-sbga229.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-spring-drive-diver-titanium-sbga231",
+  "brand": "Grand Seiko",
+  "model": "Spring Drive Diver Titanium",
+  "ref": "SBGA231",
+  "price": 7300,
+  "tier": 4,
+  "img": "/watches/grand-seiko-spring-drive-diver-titanium-sbga231.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-midnight-blue-spring-drive-sbga375",
+  "brand": "Grand Seiko",
+  "model": "Midnight Blue Spring Drive",
+  "ref": "SBGA375",
+  "price": 5400,
+  "tier": 3,
+  "img": "/watches/grand-seiko-midnight-blue-spring-drive-sbga375.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-champagne-spring-drive-sbga373",
+  "brand": "Grand Seiko",
+  "model": "Champagne Spring Drive",
+  "ref": "SBGA373",
+  "price": 5400,
+  "tier": 3,
+  "img": "/watches/grand-seiko-champagne-spring-drive-sbga373.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-spring-drive-44gs-sbga285",
+  "brand": "Grand Seiko",
+  "model": "Spring Drive 44GS",
+  "ref": "SBGA285",
+  "price": 4800,
+  "tier": 3,
+  "img": "/watches/grand-seiko-spring-drive-44gs-sbga285.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-automatic-gmt-ivory-sbgr261",
+  "brand": "Grand Seiko",
+  "model": "Automatic GMT Ivory",
+  "ref": "SBGR261",
+  "price": 4300,
+  "tier": 3,
+  "img": "/watches/grand-seiko-automatic-gmt-ivory-sbgr261.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-automatic-black-sbgr317",
+  "brand": "Grand Seiko",
+  "model": "Automatic Black",
+  "ref": "SBGR317",
+  "price": 4600,
+  "tier": 3,
+  "img": "/watches/grand-seiko-automatic-black-sbgr317.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-manual-wind-sbgw231",
+  "brand": "Grand Seiko",
+  "model": "Manual Wind",
+  "ref": "SBGW231",
+  "price": 4300,
+  "tier": 3,
+  "img": "/watches/grand-seiko-manual-wind-sbgw231.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-kishun-manual-sbgw283",
+  "brand": "Grand Seiko",
+  "model": "Kishun Manual",
+  "ref": "SBGW283",
+  "price": 4800,
+  "tier": 3,
+  "img": "/watches/grand-seiko-kishun-manual-sbgw283.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-boshu-manual-sbgw287",
+  "brand": "Grand Seiko",
+  "model": "Boshu Manual",
+  "ref": "SBGW287",
+  "price": 4800,
+  "tier": 3,
+  "img": "/watches/grand-seiko-boshu-manual-sbgw287.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-quartz-sbgx261",
+  "brand": "Grand Seiko",
+  "model": "Quartz",
+  "ref": "SBGX261",
+  "price": 2200,
+  "tier": 3,
+  "img": "/watches/grand-seiko-quartz-sbgx261.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-quartz-snowflake-dial-sbgx355",
+  "brand": "Grand Seiko",
+  "model": "Quartz Snowflake Dial",
+  "ref": "SBGX355",
+  "price": 3800,
+  "tier": 3,
+  "img": "/watches/grand-seiko-quartz-snowflake-dial-sbgx355.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-quartz-gmt-sbgn003",
+  "brand": "Grand Seiko",
+  "model": "Quartz GMT",
+  "ref": "SBGN003",
+  "price": 2700,
+  "tier": 3,
+  "img": "/watches/grand-seiko-quartz-gmt-sbgn003.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-quartz-gmt-blue-sbgn005",
+  "brand": "Grand Seiko",
+  "model": "Quartz GMT Blue",
+  "ref": "SBGN005",
+  "price": 2700,
+  "tier": 3,
+  "img": "/watches/grand-seiko-quartz-gmt-blue-sbgn005.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-quartz-gmt-black-sbgn013",
+  "brand": "Grand Seiko",
+  "model": "Quartz GMT Black",
+  "ref": "SBGN013",
+  "price": 3000,
+  "tier": 3,
+  "img": "/watches/grand-seiko-quartz-gmt-black-sbgn013.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-gmt-spring-drive-200m-sbge205",
+  "brand": "Grand Seiko",
+  "model": "GMT Spring Drive 200m",
+  "ref": "SBGE205",
+  "price": 5700,
+  "tier": 3,
+  "img": "/watches/grand-seiko-gmt-spring-drive-200m-sbge205.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-spring-drive-gmt-sport-sbge215",
+  "brand": "Grand Seiko",
+  "model": "Spring Drive GMT Sport",
+  "ref": "SBGE215",
+  "price": 6300,
+  "tier": 4,
+  "img": "/watches/grand-seiko-spring-drive-gmt-sport-sbge215.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-kanro-gmt-sbge271",
+  "brand": "Grand Seiko",
+  "model": "Kanro GMT",
+  "ref": "SBGE271",
+  "price": 6800,
+  "tier": 4,
+  "img": "/watches/grand-seiko-kanro-gmt-sbge271.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-gmt-peacock-sbge269",
+  "brand": "Grand Seiko",
+  "model": "GMT Peacock",
+  "ref": "SBGE269",
+  "price": 6800,
+  "tier": 4,
+  "img": "/watches/grand-seiko-gmt-peacock-sbge269.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-evolution-9-limited-slga001",
+  "brand": "Grand Seiko",
+  "model": "Evolution 9 Limited",
+  "ref": "SLGA001",
+  "price": 41000,
+  "tier": 5,
+  "img": "/watches/grand-seiko-evolution-9-limited-slga001.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-hi-beat-birch-bark-slgh007",
+  "brand": "Grand Seiko",
+  "model": "Hi-Beat Birch Bark",
+  "ref": "SLGH007",
+  "price": 9500,
+  "tier": 4,
+  "img": "/watches/grand-seiko-hi-beat-birch-bark-slgh007.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-hi-beat-gmt-special-sbgj235",
+  "brand": "Grand Seiko",
+  "model": "Hi-Beat GMT Special",
+  "ref": "SBGJ235",
+  "price": 7200,
+  "tier": 4,
+  "img": "/watches/grand-seiko-hi-beat-gmt-special-sbgj235.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-spring-drive-black-ceramic-sbga449",
+  "brand": "Grand Seiko",
+  "model": "Spring Drive Black Ceramic",
+  "ref": "SBGA449",
+  "price": 5600,
+  "tier": 3,
+  "img": "/watches/grand-seiko-spring-drive-black-ceramic-sbga449.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "grand-seiko-hi-beat-36000-sbgh279",
+  "brand": "Grand Seiko",
+  "model": "Hi-Beat 36000",
+  "ref": "SBGH279",
+  "price": 6100,
+  "tier": 4,
+  "img": "/watches/grand-seiko-hi-beat-36000-sbgh279.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-dw-5600e-dw-5600e-1",
+  "brand": "Casio",
+  "model": "G-Shock DW-5600E",
+  "ref": "DW-5600E-1",
+  "price": 55,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-dw-5600e-dw-5600e-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-gw-5000u-gw-5000u-1",
+  "brand": "Casio",
+  "model": "G-Shock GW-5000U",
+  "ref": "GW-5000U-1",
+  "price": 300,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-gw-5000u-gw-5000u-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-gw-m5610u-gw-m5610u-1",
+  "brand": "Casio",
+  "model": "G-Shock GW-M5610U",
+  "ref": "GW-M5610U-1",
+  "price": 110,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-gw-m5610u-gw-m5610u-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-ga-2100-casioak-ga-2100-1a1",
+  "brand": "Casio",
+  "model": "G-Shock GA-2100 CasiOak",
+  "ref": "GA-2100-1A1",
+  "price": 100,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-ga-2100-casioak-ga-2100-1a1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-gmw-b5000-full-metal-gmw-b5000d-1",
+  "brand": "Casio",
+  "model": "G-Shock GMW-B5000 Full Metal",
+  "ref": "GMW-B5000D-1",
+  "price": 500,
+  "tier": 2,
+  "img": "/watches/casio-g-shock-gmw-b5000-full-metal-gmw-b5000d-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-dw-6900-dw-6900-1",
+  "brand": "Casio",
+  "model": "G-Shock DW-6900",
+  "ref": "DW-6900-1",
+  "price": 70,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-dw-6900-dw-6900-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-ga-110-ga-110-1",
+  "brand": "Casio",
+  "model": "G-Shock GA-110",
+  "ref": "GA-110-1",
+  "price": 110,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-ga-110-ga-110-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-rangeman-gw-9400-1",
+  "brand": "Casio",
+  "model": "G-Shock Rangeman",
+  "ref": "GW-9400-1",
+  "price": 250,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-rangeman-gw-9400-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-mudmaster-gg-b100-1",
+  "brand": "Casio",
+  "model": "G-Shock Mudmaster",
+  "ref": "GG-B100-1",
+  "price": 320,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-mudmaster-gg-b100-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-mudmaster-carbon-gwg-2000-1a1",
+  "brand": "Casio",
+  "model": "G-Shock Mudmaster Carbon",
+  "ref": "GWG-2000-1A1",
+  "price": 750,
+  "tier": 2,
+  "img": "/watches/casio-g-shock-mudmaster-carbon-gwg-2000-1a1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-frogman-gwf-a1000-1",
+  "brand": "Casio",
+  "model": "G-Shock Frogman",
+  "ref": "GWF-A1000-1",
+  "price": 750,
+  "tier": 2,
+  "img": "/watches/casio-g-shock-frogman-gwf-a1000-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-mr-g-mrg-b5000b-1",
+  "brand": "Casio",
+  "model": "G-Shock MR-G",
+  "ref": "MRG-B5000B-1",
+  "price": 3500,
+  "tier": 3,
+  "img": "/watches/casio-g-shock-mr-g-mrg-b5000b-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-mt-g-mtg-b2000-1",
+  "brand": "Casio",
+  "model": "G-Shock MT-G",
+  "ref": "MTG-B2000-1",
+  "price": 950,
+  "tier": 2,
+  "img": "/watches/casio-g-shock-mt-g-mtg-b2000-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-mt-g-b3000-mtg-b3000-1",
+  "brand": "Casio",
+  "model": "G-Shock MT-G B3000",
+  "ref": "MTG-B3000-1",
+  "price": 1100,
+  "tier": 2,
+  "img": "/watches/casio-g-shock-mt-g-b3000-mtg-b3000-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-ga-2000-ga-2000-1a",
+  "brand": "Casio",
+  "model": "G-Shock GA-2000",
+  "ref": "GA-2000-1A",
+  "price": 130,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-ga-2000-ga-2000-1a.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-g-steel-gst-b400-1",
+  "brand": "Casio",
+  "model": "G-Shock G-Steel",
+  "ref": "GST-B400-1",
+  "price": 300,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-g-steel-gst-b400-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-gbd-200-gbd-200-1",
+  "brand": "Casio",
+  "model": "G-Shock GBD-200",
+  "ref": "GBD-200-1",
+  "price": 150,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-gbd-200-gbd-200-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-ga-b2100-solar-ga-b2100-1a1",
+  "brand": "Casio",
+  "model": "G-Shock GA-B2100 Solar",
+  "ref": "GA-B2100-1A1",
+  "price": 160,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-ga-b2100-solar-ga-b2100-1a1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-gm-2100-metal-gm-2100-1",
+  "brand": "Casio",
+  "model": "G-Shock GM-2100 Metal",
+  "ref": "GM-2100-1",
+  "price": 200,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-gm-2100-metal-gm-2100-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-gw-6900-solar-gw-6900-1",
+  "brand": "Casio",
+  "model": "G-Shock GW-6900 Solar",
+  "ref": "GW-6900-1",
+  "price": 90,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-gw-6900-solar-gw-6900-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-dw-9052-dw-9052-1",
+  "brand": "Casio",
+  "model": "G-Shock DW-9052",
+  "ref": "DW-9052-1",
+  "price": 60,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-dw-9052-dw-9052-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-ga-700-ga-700-1",
+  "brand": "Casio",
+  "model": "G-Shock GA-700",
+  "ref": "GA-700-1",
+  "price": 90,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-ga-700-ga-700-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-ga-100-ga-100-1a1",
+  "brand": "Casio",
+  "model": "G-Shock GA-100",
+  "ref": "GA-100-1A1",
+  "price": 100,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-ga-100-ga-100-1a1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-dw-5600-military-dw-5600ms-1",
+  "brand": "Casio",
+  "model": "G-Shock DW-5600 Military",
+  "ref": "DW-5600MS-1",
+  "price": 75,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-dw-5600-military-dw-5600ms-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "casio-g-shock-g-7900-rescue-g-7900-1",
+  "brand": "Casio",
+  "model": "G-Shock G-7900 Rescue",
+  "ref": "G-7900-1",
+  "price": 90,
+  "tier": 1,
+  "img": "/watches/casio-g-shock-g-7900-rescue-g-7900-1.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-prx-powermatic-80-t137-407-11-051-00",
+  "brand": "Tissot",
+  "model": "PRX Powermatic 80",
+  "ref": "T137.407.11.051.00",
+  "price": 725,
+  "tier": 2,
+  "img": "/watches/tissot-prx-powermatic-80-t137-407-11-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-prx-quartz-t137-410-11-051-00",
+  "brand": "Tissot",
+  "model": "PRX Quartz",
+  "ref": "T137.410.11.051.00",
+  "price": 375,
+  "tier": 1,
+  "img": "/watches/tissot-prx-quartz-t137-410-11-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-prx-chronograph-t137-427-11-041-00",
+  "brand": "Tissot",
+  "model": "PRX Chronograph",
+  "ref": "T137.427.11.041.00",
+  "price": 1795,
+  "tier": 2,
+  "img": "/watches/tissot-prx-chronograph-t137-427-11-041-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-seastar-1000-powermatic-t120-407-11-041-00",
+  "brand": "Tissot",
+  "model": "Seastar 1000 Powermatic",
+  "ref": "T120.407.11.041.00",
+  "price": 775,
+  "tier": 2,
+  "img": "/watches/tissot-seastar-1000-powermatic-t120-407-11-041-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-seastar-2000-t120-607-11-041-00",
+  "brand": "Tissot",
+  "model": "Seastar 2000",
+  "ref": "T120.607.11.041.00",
+  "price": 1075,
+  "tier": 2,
+  "img": "/watches/tissot-seastar-2000-t120-607-11-041-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-gentleman-powermatic-t127-407-11-051-00",
+  "brand": "Tissot",
+  "model": "Gentleman Powermatic",
+  "ref": "T127.407.11.051.00",
+  "price": 875,
+  "tier": 2,
+  "img": "/watches/tissot-gentleman-powermatic-t127-407-11-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-gentleman-quartz-t127-410-11-051-00",
+  "brand": "Tissot",
+  "model": "Gentleman Quartz",
+  "ref": "T127.410.11.051.00",
+  "price": 475,
+  "tier": 1,
+  "img": "/watches/tissot-gentleman-quartz-t127-410-11-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-chemin-des-tourelles-t099-407-11-053-00",
+  "brand": "Tissot",
+  "model": "Chemin des Tourelles",
+  "ref": "T099.407.11.053.00",
+  "price": 950,
+  "tier": 2,
+  "img": "/watches/tissot-chemin-des-tourelles-t099-407-11-053-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-le-locle-powermatic-t006-407-11-053-00",
+  "brand": "Tissot",
+  "model": "Le Locle Powermatic",
+  "ref": "T006.407.11.053.00",
+  "price": 775,
+  "tier": 2,
+  "img": "/watches/tissot-le-locle-powermatic-t006-407-11-053-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-visodate-t019-430-11-031-00",
+  "brand": "Tissot",
+  "model": "Visodate",
+  "ref": "T019.430.11.031.00",
+  "price": 500,
+  "tier": 2,
+  "img": "/watches/tissot-visodate-t019-430-11-031-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-carson-powermatic-t122-407-11-031-00",
+  "brand": "Tissot",
+  "model": "Carson Powermatic",
+  "ref": "T122.407.11.031.00",
+  "price": 850,
+  "tier": 2,
+  "img": "/watches/tissot-carson-powermatic-t122-407-11-031-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-pr-100-powermatic-t101-407-11-051-00",
+  "brand": "Tissot",
+  "model": "PR 100 Powermatic",
+  "ref": "T101.407.11.051.00",
+  "price": 525,
+  "tier": 2,
+  "img": "/watches/tissot-pr-100-powermatic-t101-407-11-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-chrono-xl-t116-617-11-047-00",
+  "brand": "Tissot",
+  "model": "Chrono XL",
+  "ref": "T116.617.11.047.00",
+  "price": 375,
+  "tier": 1,
+  "img": "/watches/tissot-chrono-xl-t116-617-11-047-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-supersport-chrono-t125-617-11-051-00",
+  "brand": "Tissot",
+  "model": "Supersport Chrono",
+  "ref": "T125.617.11.051.00",
+  "price": 475,
+  "tier": 1,
+  "img": "/watches/tissot-supersport-chrono-t125-617-11-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-t-race-t115-427-27-051-00",
+  "brand": "Tissot",
+  "model": "T-Race",
+  "ref": "T115.427.27.051.00",
+  "price": 775,
+  "tier": 2,
+  "img": "/watches/tissot-t-race-t115-427-27-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-heritage-1938-t142-407-16-051-00",
+  "brand": "Tissot",
+  "model": "Heritage 1938",
+  "ref": "T142.407.16.051.00",
+  "price": 925,
+  "tier": 2,
+  "img": "/watches/tissot-heritage-1938-t142-407-16-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-telemeter-1938-t142-462-16-032-00",
+  "brand": "Tissot",
+  "model": "Telemeter 1938",
+  "ref": "T142.462.16.032.00",
+  "price": 2150,
+  "tier": 3,
+  "img": "/watches/tissot-telemeter-1938-t142-462-16-032-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-prs-516-powermatic-t131-407-11-051-00",
+  "brand": "Tissot",
+  "model": "PRS 516 Powermatic",
+  "ref": "T131.407.11.051.00",
+  "price": 1025,
+  "tier": 2,
+  "img": "/watches/tissot-prs-516-powermatic-t131-407-11-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-tradition-t063-639-16-037-00",
+  "brand": "Tissot",
+  "model": "Tradition",
+  "ref": "T063.639.16.037.00",
+  "price": 525,
+  "tier": 2,
+  "img": "/watches/tissot-tradition-t063-639-16-037-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-couturier-t035-407-11-051-00",
+  "brand": "Tissot",
+  "model": "Couturier",
+  "ref": "T035.407.11.051.00",
+  "price": 800,
+  "tier": 2,
+  "img": "/watches/tissot-couturier-t035-407-11-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-ballade-t108-407-16-032-00",
+  "brand": "Tissot",
+  "model": "Ballade",
+  "ref": "T108.407.16.032.00",
+  "price": 950,
+  "tier": 2,
+  "img": "/watches/tissot-ballade-t108-407-16-032-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-everytime-t143-410-16-033-00",
+  "brand": "Tissot",
+  "model": "Everytime",
+  "ref": "T143.410.16.033.00",
+  "price": 295,
+  "tier": 1,
+  "img": "/watches/tissot-everytime-t143-410-16-033-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-t-touch-connect-solar-t121-420-47-051-00",
+  "brand": "Tissot",
+  "model": "T-Touch Connect Solar",
+  "ref": "T121.420.47.051.00",
+  "price": 1050,
+  "tier": 2,
+  "img": "/watches/tissot-t-touch-connect-solar-t121-420-47-051-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-sideral-powermatic-t145-407-97-057-00",
+  "brand": "Tissot",
+  "model": "Sideral Powermatic",
+  "ref": "T145.407.97.057.00",
+  "price": 950,
+  "tier": 2,
+  "img": "/watches/tissot-sideral-powermatic-t145-407-97-057-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "tissot-prx-powermatic-ice-blue-t137-407-11-351-00",
+  "brand": "Tissot",
+  "model": "PRX Powermatic Ice Blue",
+  "ref": "T137.407.11.351.00",
+  "price": 750,
+  "tier": 2,
+  "img": "/watches/tissot-prx-powermatic-ice-blue-t137-407-11-351-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-promaster-diver-eco-drive-bn0150-28e",
+  "brand": "Citizen",
+  "model": "Promaster Diver Eco-Drive",
+  "ref": "BN0150-28E",
+  "price": 230,
+  "tier": 1,
+  "img": "/watches/citizen-promaster-diver-eco-drive-bn0150-28e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-promaster-super-titanium-bn0200-81e",
+  "brand": "Citizen",
+  "model": "Promaster Super Titanium",
+  "ref": "BN0200-81E",
+  "price": 350,
+  "tier": 1,
+  "img": "/watches/citizen-promaster-super-titanium-bn0200-81e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-eco-drive-field-bm8180-bm8180-03e",
+  "brand": "Citizen",
+  "model": "Eco-Drive Field BM8180",
+  "ref": "BM8180-03E",
+  "price": 160,
+  "tier": 1,
+  "img": "/watches/citizen-eco-drive-field-bm8180-bm8180-03e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-tsuyosa-nj0150-56e",
+  "brand": "Citizen",
+  "model": "Tsuyosa",
+  "ref": "NJ0150-56E",
+  "price": 300,
+  "tier": 1,
+  "img": "/watches/citizen-tsuyosa-nj0150-56e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-tsuyosa-37-nj0200-50e",
+  "brand": "Citizen",
+  "model": "Tsuyosa 37",
+  "ref": "NJ0200-50E",
+  "price": 300,
+  "tier": 1,
+  "img": "/watches/citizen-tsuyosa-37-nj0200-50e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-promaster-skyhawk-a-t-jy8078-52l",
+  "brand": "Citizen",
+  "model": "Promaster Skyhawk A-T",
+  "ref": "JY8078-52L",
+  "price": 550,
+  "tier": 2,
+  "img": "/watches/citizen-promaster-skyhawk-a-t-jy8078-52l.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-promaster-altichron-bn4044-15e",
+  "brand": "Citizen",
+  "model": "Promaster Altichron",
+  "ref": "BN4044-15E",
+  "price": 500,
+  "tier": 2,
+  "img": "/watches/citizen-promaster-altichron-bn4044-15e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-series-8-nb1050-59e",
+  "brand": "Citizen",
+  "model": "Series 8",
+  "ref": "NB1050-59E",
+  "price": 950,
+  "tier": 2,
+  "img": "/watches/citizen-series-8-nb1050-59e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-series-8-gmt-nb6030-59l",
+  "brand": "Citizen",
+  "model": "Series 8 GMT",
+  "ref": "NB6030-59L",
+  "price": 1150,
+  "tier": 2,
+  "img": "/watches/citizen-series-8-gmt-nb6030-59l.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-the-citizen-aq4100-57e",
+  "brand": "Citizen",
+  "model": "The Citizen",
+  "ref": "AQ4100-57E",
+  "price": 3200,
+  "tier": 3,
+  "img": "/watches/citizen-the-citizen-aq4100-57e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-promaster-tough-bn1024-01e",
+  "brand": "Citizen",
+  "model": "Promaster Tough",
+  "ref": "BN1024-01E",
+  "price": 280,
+  "tier": 1,
+  "img": "/watches/citizen-promaster-tough-bn1024-01e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-nighthawk-bj7000-52e",
+  "brand": "Citizen",
+  "model": "Nighthawk",
+  "ref": "BJ7000-52E",
+  "price": 300,
+  "tier": 1,
+  "img": "/watches/citizen-nighthawk-bj7000-52e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-corso-bm7100-59e",
+  "brand": "Citizen",
+  "model": "Corso",
+  "ref": "BM7100-59E",
+  "price": 225,
+  "tier": 1,
+  "img": "/watches/citizen-corso-bm7100-59e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-calendrier-bu2021-69l",
+  "brand": "Citizen",
+  "model": "Calendrier",
+  "ref": "BU2021-69L",
+  "price": 300,
+  "tier": 1,
+  "img": "/watches/citizen-calendrier-bu2021-69l.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-promaster-diver-automatic-ny0040-09e",
+  "brand": "Citizen",
+  "model": "Promaster Diver Automatic",
+  "ref": "NY0040-09E",
+  "price": 250,
+  "tier": 1,
+  "img": "/watches/citizen-promaster-diver-automatic-ny0040-09e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-promaster-fugu-ny0125-83e",
+  "brand": "Citizen",
+  "model": "Promaster Fugu",
+  "ref": "NY0125-83E",
+  "price": 320,
+  "tier": 1,
+  "img": "/watches/citizen-promaster-fugu-ny0125-83e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-radio-controlled-pcat-cb5916-59l",
+  "brand": "Citizen",
+  "model": "Radio Controlled PCAT",
+  "ref": "CB5916-59L",
+  "price": 550,
+  "tier": 2,
+  "img": "/watches/citizen-radio-controlled-pcat-cb5916-59l.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-promaster-radio-at8020-at8020-54l",
+  "brand": "Citizen",
+  "model": "Promaster Radio AT8020",
+  "ref": "AT8020-54L",
+  "price": 450,
+  "tier": 1,
+  "img": "/watches/citizen-promaster-radio-at8020-at8020-54l.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-brycen-aw1590-51e",
+  "brand": "Citizen",
+  "model": "Brycen",
+  "ref": "AW1590-51E",
+  "price": 225,
+  "tier": 1,
+  "img": "/watches/citizen-brycen-aw1590-51e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "citizen-axiom-ga1050-51b",
+  "brand": "Citizen",
+  "model": "Axiom",
+  "ref": "GA1050-51B",
+  "price": 250,
+  "tier": 1,
+  "img": "/watches/citizen-axiom-ga1050-51b.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-khaki-field-mechanical-h69439931",
+  "brand": "Hamilton",
+  "model": "Khaki Field Mechanical",
+  "ref": "H69439931",
+  "price": 545,
+  "tier": 2,
+  "img": "/watches/hamilton-khaki-field-mechanical-h69439931.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-khaki-field-automatic-h70555533",
+  "brand": "Hamilton",
+  "model": "Khaki Field Automatic",
+  "ref": "H70555533",
+  "price": 625,
+  "tier": 2,
+  "img": "/watches/hamilton-khaki-field-automatic-h70555533.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-khaki-field-murph-h70405730",
+  "brand": "Hamilton",
+  "model": "Khaki Field Murph",
+  "ref": "H70405730",
+  "price": 895,
+  "tier": 2,
+  "img": "/watches/hamilton-khaki-field-murph-h70405730.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-khaki-field-expedition-h70225930",
+  "brand": "Hamilton",
+  "model": "Khaki Field Expedition",
+  "ref": "H70225930",
+  "price": 1045,
+  "tier": 2,
+  "img": "/watches/hamilton-khaki-field-expedition-h70225930.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-khaki-aviation-pilot-h64615135",
+  "brand": "Hamilton",
+  "model": "Khaki Aviation Pilot",
+  "ref": "H64615135",
+  "price": 1095,
+  "tier": 2,
+  "img": "/watches/hamilton-khaki-aviation-pilot-h64615135.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-khaki-navy-scuba-h82335131",
+  "brand": "Hamilton",
+  "model": "Khaki Navy Scuba",
+  "ref": "H82335131",
+  "price": 745,
+  "tier": 2,
+  "img": "/watches/hamilton-khaki-navy-scuba-h82335131.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-khaki-navy-frogman-h77605135",
+  "brand": "Hamilton",
+  "model": "Khaki Navy Frogman",
+  "ref": "H77605135",
+  "price": 1195,
+  "tier": 2,
+  "img": "/watches/hamilton-khaki-navy-frogman-h77605135.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-jazzmaster-open-heart-h32675551",
+  "brand": "Hamilton",
+  "model": "Jazzmaster Open Heart",
+  "ref": "H32675551",
+  "price": 1045,
+  "tier": 2,
+  "img": "/watches/hamilton-jazzmaster-open-heart-h32675551.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-jazzmaster-gmt-h32695131",
+  "brand": "Hamilton",
+  "model": "Jazzmaster GMT",
+  "ref": "H32695131",
+  "price": 1245,
+  "tier": 2,
+  "img": "/watches/hamilton-jazzmaster-gmt-h32695131.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-jazzmaster-performer-chrono-h36606130",
+  "brand": "Hamilton",
+  "model": "Jazzmaster Performer Chrono",
+  "ref": "H36606130",
+  "price": 1695,
+  "tier": 2,
+  "img": "/watches/hamilton-jazzmaster-performer-chrono-h36606130.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-intra-matic-chronograph-h-h38429730",
+  "brand": "Hamilton",
+  "model": "Intra-Matic Chronograph H",
+  "ref": "H38429730",
+  "price": 2195,
+  "tier": 3,
+  "img": "/watches/hamilton-intra-matic-chronograph-h-h38429730.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-intra-matic-automatic-h38455151",
+  "brand": "Hamilton",
+  "model": "Intra-Matic Automatic",
+  "ref": "H38455151",
+  "price": 845,
+  "tier": 2,
+  "img": "/watches/hamilton-intra-matic-automatic-h38455151.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-pan-europ-h35405741",
+  "brand": "Hamilton",
+  "model": "Pan Europ",
+  "ref": "H35405741",
+  "price": 1195,
+  "tier": 2,
+  "img": "/watches/hamilton-pan-europ-h35405741.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-ventura-h24301131",
+  "brand": "Hamilton",
+  "model": "Ventura",
+  "ref": "H24301131",
+  "price": 895,
+  "tier": 2,
+  "img": "/watches/hamilton-ventura-h24301131.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-ventura-elvis80-h24585331",
+  "brand": "Hamilton",
+  "model": "Ventura Elvis80",
+  "ref": "H24585331",
+  "price": 1645,
+  "tier": 2,
+  "img": "/watches/hamilton-ventura-elvis80-h24585331.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-boulton-h13431553",
+  "brand": "Hamilton",
+  "model": "Boulton",
+  "ref": "H13431553",
+  "price": 845,
+  "tier": 2,
+  "img": "/watches/hamilton-boulton-h13431553.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-khaki-field-king-h64455133",
+  "brand": "Hamilton",
+  "model": "Khaki Field King",
+  "ref": "H64455133",
+  "price": 645,
+  "tier": 2,
+  "img": "/watches/hamilton-khaki-field-king-h64455133.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-khaki-aviation-x-wind-h77616533",
+  "brand": "Hamilton",
+  "model": "Khaki Aviation X-Wind",
+  "ref": "H77616533",
+  "price": 1395,
+  "tier": 2,
+  "img": "/watches/hamilton-khaki-aviation-x-wind-h77616533.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-spirit-of-liberty-h42415551",
+  "brand": "Hamilton",
+  "model": "Spirit of Liberty",
+  "ref": "H42415551",
+  "price": 1095,
+  "tier": 2,
+  "img": "/watches/hamilton-spirit-of-liberty-h42415551.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "hamilton-jazzmaster-maestro-h32576141",
+  "brand": "Hamilton",
+  "model": "Jazzmaster Maestro",
+  "ref": "H32576141",
+  "price": 1395,
+  "tier": 2,
+  "img": "/watches/hamilton-jazzmaster-maestro-h32576141.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-bambino-version-2-ra-ac0p02l",
+  "brand": "Orient",
+  "model": "Bambino Version 2",
+  "ref": "RA-AC0P02L",
+  "price": 175,
+  "tier": 1,
+  "img": "/watches/orient-bambino-version-2-ra-ac0p02l.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-bambino-38-ra-ac0m03s",
+  "brand": "Orient",
+  "model": "Bambino 38",
+  "ref": "RA-AC0M03S",
+  "price": 200,
+  "tier": 1,
+  "img": "/watches/orient-bambino-38-ra-ac0m03s.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-kamasu-ra-aa0002l",
+  "brand": "Orient",
+  "model": "Kamasu",
+  "ref": "RA-AA0002L",
+  "price": 230,
+  "tier": 1,
+  "img": "/watches/orient-kamasu-ra-aa0002l.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-ray-ii-faa02004b",
+  "brand": "Orient",
+  "model": "Ray II",
+  "ref": "FAA02004B",
+  "price": 180,
+  "tier": 1,
+  "img": "/watches/orient-ray-ii-faa02004b.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-triton-ra-el0002l",
+  "brand": "Orient",
+  "model": "Triton",
+  "ref": "RA-EL0002L",
+  "price": 400,
+  "tier": 1,
+  "img": "/watches/orient-triton-ra-el0002l.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-orient-star-classic-re-at0001s",
+  "brand": "Orient",
+  "model": "Orient Star Classic",
+  "ref": "RE-AT0001S",
+  "price": 550,
+  "tier": 2,
+  "img": "/watches/orient-orient-star-classic-re-at0001s.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-orient-star-contemporary-re-au0002s",
+  "brand": "Orient",
+  "model": "Orient Star Contemporary",
+  "ref": "RE-AU0002S",
+  "price": 600,
+  "tier": 2,
+  "img": "/watches/orient-orient-star-contemporary-re-au0002s.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-sun-and-moon-ra-as0005s",
+  "brand": "Orient",
+  "model": "Sun and Moon",
+  "ref": "RA-AS0005S",
+  "price": 280,
+  "tier": 1,
+  "img": "/watches/orient-sun-and-moon-ra-as0005s.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-defender-ra-ak0402e",
+  "brand": "Orient",
+  "model": "Defender",
+  "ref": "RA-AK0402E",
+  "price": 180,
+  "tier": 1,
+  "img": "/watches/orient-defender-ra-ak0402e.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-symphony-ra-ac0f05b",
+  "brand": "Orient",
+  "model": "Symphony",
+  "ref": "RA-AC0F05B",
+  "price": 150,
+  "tier": 1,
+  "img": "/watches/orient-symphony-ra-ac0f05b.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-bambino-small-seconds-ra-ap0003s",
+  "brand": "Orient",
+  "model": "Bambino Small Seconds",
+  "ref": "RA-AP0003S",
+  "price": 170,
+  "tier": 1,
+  "img": "/watches/orient-bambino-small-seconds-ra-ap0003s.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "orient-kano-ra-aa0011b",
+  "brand": "Orient",
+  "model": "Kano",
+  "ref": "RA-AA0011B",
+  "price": 200,
+  "tier": 1,
+  "img": "/watches/orient-kano-ra-aa0011b.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "bulova-lunar-pilot-96b258",
+  "brand": "Bulova",
+  "model": "Lunar Pilot",
+  "ref": "96B258",
+  "price": 475,
+  "tier": 1,
+  "img": "/watches/bulova-lunar-pilot-96b258.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "bulova-lunar-pilot-45mm-98a285",
+  "brand": "Bulova",
+  "model": "Lunar Pilot 45mm",
+  "ref": "98A285",
+  "price": 895,
+  "tier": 2,
+  "img": "/watches/bulova-lunar-pilot-45mm-98a285.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "bulova-precisionist-96b175",
+  "brand": "Bulova",
+  "model": "Precisionist",
+  "ref": "96B175",
+  "price": 375,
+  "tier": 1,
+  "img": "/watches/bulova-precisionist-96b175.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "bulova-surveyor-96b214",
+  "brand": "Bulova",
+  "model": "Surveyor",
+  "ref": "96B214",
+  "price": 325,
+  "tier": 1,
+  "img": "/watches/bulova-surveyor-96b214.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "bulova-marine-star-96b256",
+  "brand": "Bulova",
+  "model": "Marine Star",
+  "ref": "96B256",
+  "price": 375,
+  "tier": 1,
+  "img": "/watches/bulova-marine-star-96b256.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "bulova-jet-star-96b401",
+  "brand": "Bulova",
+  "model": "Jet Star",
+  "ref": "96B401",
+  "price": 595,
+  "tier": 2,
+  "img": "/watches/bulova-jet-star-96b401.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "bulova-hack-watch-96a259",
+  "brand": "Bulova",
+  "model": "Hack Watch",
+  "ref": "96A259",
+  "price": 350,
+  "tier": 1,
+  "img": "/watches/bulova-hack-watch-96a259.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "bulova-oceanographer-devil-diver-96b350",
+  "brand": "Bulova",
+  "model": "Oceanographer Devil Diver",
+  "ref": "96B350",
+  "price": 695,
+  "tier": 2,
+  "img": "/watches/bulova-oceanographer-devil-diver-96b350.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-tangente-139",
+  "brand": "NOMOS",
+  "model": "Tangente",
+  "ref": "139",
+  "price": 2180,
+  "tier": 3,
+  "img": "/watches/nomos-tangente-139.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-tangente-38-164",
+  "brand": "NOMOS",
+  "model": "Tangente 38",
+  "ref": "164",
+  "price": 2340,
+  "tier": 3,
+  "img": "/watches/nomos-tangente-38-164.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-orion-309",
+  "brand": "NOMOS",
+  "model": "Orion",
+  "ref": "309",
+  "price": 2620,
+  "tier": 3,
+  "img": "/watches/nomos-orion-309.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-orion-38-387",
+  "brand": "NOMOS",
+  "model": "Orion 38",
+  "ref": "387",
+  "price": 2780,
+  "tier": 3,
+  "img": "/watches/nomos-orion-38-387.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-club-campus-737",
+  "brand": "NOMOS",
+  "model": "Club Campus",
+  "ref": "737",
+  "price": 1700,
+  "tier": 2,
+  "img": "/watches/nomos-club-campus-737.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-club-campus-38-738",
+  "brand": "NOMOS",
+  "model": "Club Campus 38",
+  "ref": "738",
+  "price": 1800,
+  "tier": 2,
+  "img": "/watches/nomos-club-campus-38-738.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-club-sport-neomatik-751",
+  "brand": "NOMOS",
+  "model": "Club Sport Neomatik",
+  "ref": "751",
+  "price": 3780,
+  "tier": 3,
+  "img": "/watches/nomos-club-sport-neomatik-751.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-metro-1101",
+  "brand": "NOMOS",
+  "model": "Metro",
+  "ref": "1101",
+  "price": 3280,
+  "tier": 3,
+  "img": "/watches/nomos-metro-1101.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-metro-neomatik-1110",
+  "brand": "NOMOS",
+  "model": "Metro Neomatik",
+  "ref": "1110",
+  "price": 4240,
+  "tier": 3,
+  "img": "/watches/nomos-metro-neomatik-1110.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-tetra-406",
+  "brand": "NOMOS",
+  "model": "Tetra",
+  "ref": "406",
+  "price": 2080,
+  "tier": 3,
+  "img": "/watches/nomos-tetra-406.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-ahoi-551",
+  "brand": "NOMOS",
+  "model": "Ahoi",
+  "ref": "551",
+  "price": 4120,
+  "tier": 3,
+  "img": "/watches/nomos-ahoi-551.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-ahoi-neomatik-560",
+  "brand": "NOMOS",
+  "model": "Ahoi Neomatik",
+  "ref": "560",
+  "price": 4480,
+  "tier": 3,
+  "img": "/watches/nomos-ahoi-neomatik-560.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-tangomat-601",
+  "brand": "NOMOS",
+  "model": "Tangomat",
+  "ref": "601",
+  "price": 3280,
+  "tier": 3,
+  "img": "/watches/nomos-tangomat-601.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-tangomat-ruthenium-604",
+  "brand": "NOMOS",
+  "model": "Tangomat Ruthenium",
+  "ref": "604",
+  "price": 3480,
+  "tier": 3,
+  "img": "/watches/nomos-tangomat-ruthenium-604.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-zurich-weltzeit-805",
+  "brand": "NOMOS",
+  "model": "Zurich Weltzeit",
+  "ref": "805",
+  "price": 6100,
+  "tier": 4,
+  "img": "/watches/nomos-zurich-weltzeit-805.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-lambda-960",
+  "brand": "NOMOS",
+  "model": "Lambda",
+  "ref": "960",
+  "price": 7200,
+  "tier": 4,
+  "img": "/watches/nomos-lambda-960.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-ludwig-201",
+  "brand": "NOMOS",
+  "model": "Ludwig",
+  "ref": "201",
+  "price": 1980,
+  "tier": 2,
+  "img": "/watches/nomos-ludwig-201.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-ludwig-neomatik-250",
+  "brand": "NOMOS",
+  "model": "Ludwig Neomatik",
+  "ref": "250",
+  "price": 3480,
+  "tier": 3,
+  "img": "/watches/nomos-ludwig-neomatik-250.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-autobahn-1301",
+  "brand": "NOMOS",
+  "model": "Autobahn",
+  "ref": "1301",
+  "price": 4800,
+  "tier": 3,
+  "img": "/watches/nomos-autobahn-1301.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "nomos-minimatik-1203",
+  "brand": "NOMOS",
+  "model": "Minimatik",
+  "ref": "1203",
+  "price": 3380,
+  "tier": 3,
+  "img": "/watches/nomos-minimatik-1203.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c63-sealander-automatic-c63-39ada",
+  "brand": "Christopher Ward",
+  "model": "C63 Sealander Automatic",
+  "ref": "C63-39ADA",
+  "price": 1050,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c63-sealander-automatic-c63-39ada.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c63-sealander-gmt-c63-39agm",
+  "brand": "Christopher Ward",
+  "model": "C63 Sealander GMT",
+  "ref": "C63-39AGM",
+  "price": 1250,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c63-sealander-gmt-c63-39agm.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c60-trident-pro-300-c60-40ada",
+  "brand": "Christopher Ward",
+  "model": "C60 Trident Pro 300",
+  "ref": "C60-40ADA",
+  "price": 1050,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c60-trident-pro-300-c60-40ada.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c60-trident-pro-600-c60-42ada",
+  "brand": "Christopher Ward",
+  "model": "C60 Trident Pro 600",
+  "ref": "C60-42ADA",
+  "price": 1150,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c60-trident-pro-600-c60-42ada.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c60-atoll-300-line",
+  "brand": "Christopher Ward",
+  "model": "C60 Atoll 300",
+  "ref": "",
+  "price": 995,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c60-atoll-300-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c1-bel-canto-c01-41apt",
+  "brand": "Christopher Ward",
+  "model": "C1 Bel Canto",
+  "ref": "C01-41APT",
+  "price": 3995,
+  "tier": 3,
+  "img": "/watches/christopher-ward-c1-bel-canto-c01-41apt.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c1-moonphase-c01-40amp",
+  "brand": "Christopher Ward",
+  "model": "C1 Moonphase",
+  "ref": "C01-40AMP",
+  "price": 2650,
+  "tier": 3,
+  "img": "/watches/christopher-ward-c1-moonphase-c01-40amp.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c65-dune-c65-38ada",
+  "brand": "Christopher Ward",
+  "model": "C65 Dune",
+  "ref": "C65-38ADA",
+  "price": 1050,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c65-dune-c65-38ada.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c65-aquitaine-c65-41ada",
+  "brand": "Christopher Ward",
+  "model": "C65 Aquitaine",
+  "ref": "C65-41ADA",
+  "price": 1150,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c65-aquitaine-c65-41ada.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c63-sandhurst-c63-39arm",
+  "brand": "Christopher Ward",
+  "model": "C63 Sandhurst",
+  "ref": "C63-39ARM",
+  "price": 1095,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c63-sandhurst-c63-39arm.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c60-chronograph-c60-43ach",
+  "brand": "Christopher Ward",
+  "model": "C60 Chronograph",
+  "ref": "C60-43ACH",
+  "price": 1995,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c60-chronograph-c60-43ach.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c63-colchester-line",
+  "brand": "Christopher Ward",
+  "model": "C63 Colchester",
+  "ref": "",
+  "price": 1195,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c63-colchester-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c60-lympstone-line",
+  "brand": "Christopher Ward",
+  "model": "C60 Lympstone",
+  "ref": "",
+  "price": 1250,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c60-lympstone-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c63-sealander-elite-line",
+  "brand": "Christopher Ward",
+  "model": "C63 Sealander Elite",
+  "ref": "",
+  "price": 1495,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c63-sealander-elite-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c60-sapphire-line",
+  "brand": "Christopher Ward",
+  "model": "C60 Sapphire",
+  "ref": "",
+  "price": 1150,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c60-sapphire-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c65-worldtimer-line",
+  "brand": "Christopher Ward",
+  "model": "C65 Worldtimer",
+  "ref": "",
+  "price": 1295,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c65-worldtimer-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c1-worldglow-line",
+  "brand": "Christopher Ward",
+  "model": "C1 Worldglow",
+  "ref": "",
+  "price": 2295,
+  "tier": 3,
+  "img": "/watches/christopher-ward-c1-worldglow-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c60-concept-line",
+  "brand": "Christopher Ward",
+  "model": "C60 Concept",
+  "ref": "",
+  "price": 1995,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c60-concept-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c63-gmt-antarctica-line",
+  "brand": "Christopher Ward",
+  "model": "C63 GMT Antarctica",
+  "ref": "",
+  "price": 1350,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c63-gmt-antarctica-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-senator-excellence-1-36-01-01-02-01",
+  "brand": "Glash\u00fctte Original",
+  "model": "Senator Excellence",
+  "ref": "1-36-01-01-02-01",
+  "price": 9700,
+  "tier": 4,
+  "img": "/watches/glash-tte-original-senator-excellence-1-36-01-01-02-01.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-senator-observer-100-14-07-02-30",
+  "brand": "Glash\u00fctte Original",
+  "model": "Senator Observer",
+  "ref": "100-14-07-02-30",
+  "price": 11800,
+  "tier": 4,
+  "img": "/watches/glash-tte-original-senator-observer-100-14-07-02-30.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-sixties-1-39-52-01-02-04",
+  "brand": "Glash\u00fctte Original",
+  "model": "Sixties",
+  "ref": "1-39-52-01-02-04",
+  "price": 7500,
+  "tier": 4,
+  "img": "/watches/glash-tte-original-sixties-1-39-52-01-02-04.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-sixties-chronograph-1-39-34-03-22-04",
+  "brand": "Glash\u00fctte Original",
+  "model": "Sixties Chronograph",
+  "ref": "1-39-34-03-22-04",
+  "price": 9300,
+  "tier": 4,
+  "img": "/watches/glash-tte-original-sixties-chronograph-1-39-34-03-22-04.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-panomaticlunar-1-90-02-42-32-05",
+  "brand": "Glash\u00fctte Original",
+  "model": "PanoMaticLunar",
+  "ref": "1-90-02-42-32-05",
+  "price": 11500,
+  "tier": 4,
+  "img": "/watches/glash-tte-original-panomaticlunar-1-90-02-42-32-05.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-panoinverse-1-66-06-04-22-05",
+  "brand": "Glash\u00fctte Original",
+  "model": "PanoInverse",
+  "ref": "1-66-06-04-22-05",
+  "price": 14800,
+  "tier": 4,
+  "img": "/watches/glash-tte-original-panoinverse-1-66-06-04-22-05.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-seaq-1-39-11-06-80-33",
+  "brand": "Glash\u00fctte Original",
+  "model": "SeaQ",
+  "ref": "1-39-11-06-80-33",
+  "price": 9200,
+  "tier": 4,
+  "img": "/watches/glash-tte-original-seaq-1-39-11-06-80-33.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-seaq-panorama-date-1-36-13-01-80-33",
+  "brand": "Glash\u00fctte Original",
+  "model": "SeaQ Panorama Date",
+  "ref": "1-36-13-01-80-33",
+  "price": 11700,
+  "tier": 4,
+  "img": "/watches/glash-tte-original-seaq-panorama-date-1-36-13-01-80-33.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-senator-chronograph-panorama-date-1-3",
+  "brand": "Glash\u00fctte Original",
+  "model": "Senator Chronograph Panorama Date",
+  "ref": "1-37-01-03-02-31",
+  "price": 13700,
+  "tier": 4,
+  "img": "/watches/glash-tte-original-senator-chronograph-panorama-date-1-3.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-panomaticcalendar-1-92-09-02-05-62",
+  "brand": "Glash\u00fctte Original",
+  "model": "PanoMaticCalendar",
+  "ref": "1-92-09-02-05-62",
+  "price": 26500,
+  "tier": 5,
+  "img": "/watches/glash-tte-original-panomaticcalendar-1-92-09-02-05-62.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-senator-cosmopolite-1-89-02-01-02-01",
+  "brand": "Glash\u00fctte Original",
+  "model": "Senator Cosmopolite",
+  "ref": "1-89-02-01-02-01",
+  "price": 22500,
+  "tier": 5,
+  "img": "/watches/glash-tte-original-senator-cosmopolite-1-89-02-01-02-01.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-senator-skeletonized-1-49-18-01-05-30",
+  "brand": "Glash\u00fctte Original",
+  "model": "Senator Skeletonized",
+  "ref": "1-49-18-01-05-30",
+  "price": 16900,
+  "tier": 5,
+  "img": "/watches/glash-tte-original-senator-skeletonized-1-49-18-01-05-30.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-sixties-panorama-date-1-39-47-01-02-0",
+  "brand": "Glash\u00fctte Original",
+  "model": "Sixties Panorama Date",
+  "ref": "1-39-47-01-02-04",
+  "price": 9300,
+  "tier": 4,
+  "img": "/watches/glash-tte-original-sixties-panorama-date-1-39-47-01-02-0.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glash-tte-original-panograph-1-61-03-42-03-01",
+  "brand": "Glash\u00fctte Original",
+  "model": "PanoGraph",
+  "ref": "1-61-03-42-03-01",
+  "price": 19800,
+  "tier": 5,
+  "img": "/watches/glash-tte-original-panograph-1-61-03-42-03-01.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-aquascaphe-classic-line",
+  "brand": "Baltic",
+  "model": "Aquascaphe Classic",
+  "ref": "",
+  "price": 650,
+  "tier": 2,
+  "img": "/watches/baltic-aquascaphe-classic-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-aquascaphe-gmt-line",
+  "brand": "Baltic",
+  "model": "Aquascaphe GMT",
+  "ref": "",
+  "price": 1050,
+  "tier": 2,
+  "img": "/watches/baltic-aquascaphe-gmt-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-aquascaphe-bronze-line",
+  "brand": "Baltic",
+  "model": "Aquascaphe Bronze",
+  "ref": "",
+  "price": 750,
+  "tier": 2,
+  "img": "/watches/baltic-aquascaphe-bronze-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-hms-002-line",
+  "brand": "Baltic",
+  "model": "HMS 002",
+  "ref": "",
+  "price": 450,
+  "tier": 1,
+  "img": "/watches/baltic-hms-002-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-bicompax-002-line",
+  "brand": "Baltic",
+  "model": "Bicompax 002",
+  "ref": "",
+  "price": 650,
+  "tier": 2,
+  "img": "/watches/baltic-bicompax-002-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-mr01-micro-rotor-line",
+  "brand": "Baltic",
+  "model": "MR01 Micro-Rotor",
+  "ref": "",
+  "price": 625,
+  "tier": 2,
+  "img": "/watches/baltic-mr01-micro-rotor-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-hermetique-tourer-line",
+  "brand": "Baltic",
+  "model": "Hermetique Tourer",
+  "ref": "",
+  "price": 650,
+  "tier": 2,
+  "img": "/watches/baltic-hermetique-tourer-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-aquascaphe-dual-crown-line",
+  "brand": "Baltic",
+  "model": "Aquascaphe Dual-Crown",
+  "ref": "",
+  "price": 850,
+  "tier": 2,
+  "img": "/watches/baltic-aquascaphe-dual-crown-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-prismic-line",
+  "brand": "Baltic",
+  "model": "Prismic",
+  "ref": "",
+  "price": 1300,
+  "tier": 2,
+  "img": "/watches/baltic-prismic-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-tricompax-line",
+  "brand": "Baltic",
+  "model": "Tricompax",
+  "ref": "",
+  "price": 2000,
+  "tier": 3,
+  "img": "/watches/baltic-tricompax-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-aquascaphe-titanium-line",
+  "brand": "Baltic",
+  "model": "Aquascaphe Titanium",
+  "ref": "",
+  "price": 950,
+  "tier": 2,
+  "img": "/watches/baltic-aquascaphe-titanium-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "baltic-aquascaphe-sb01-line",
+  "brand": "Baltic",
+  "model": "Aquascaphe SB01",
+  "ref": "",
+  "price": 600,
+  "tier": 2,
+  "img": "/watches/baltic-aquascaphe-sb01-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "junghans-max-bill-automatic-027-3500-02",
+  "brand": "Junghans",
+  "model": "Max Bill Automatic",
+  "ref": "027/3500.02",
+  "price": 1150,
+  "tier": 2,
+  "img": "/watches/junghans-max-bill-automatic-027-3500-02.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "junghans-max-bill-hand-wind-027-3700-02",
+  "brand": "Junghans",
+  "model": "Max Bill Hand Wind",
+  "ref": "027/3700.02",
+  "price": 895,
+  "tier": 2,
+  "img": "/watches/junghans-max-bill-hand-wind-027-3700-02.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "junghans-max-bill-chronoscope-027-4600-02",
+  "brand": "Junghans",
+  "model": "Max Bill Chronoscope",
+  "ref": "027/4600.02",
+  "price": 2195,
+  "tier": 3,
+  "img": "/watches/junghans-max-bill-chronoscope-027-4600-02.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "junghans-max-bill-quartz-041-4465-00",
+  "brand": "Junghans",
+  "model": "Max Bill Quartz",
+  "ref": "041/4465.00",
+  "price": 550,
+  "tier": 2,
+  "img": "/watches/junghans-max-bill-quartz-041-4465-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "junghans-meister-chronoscope-027-4120-03",
+  "brand": "Junghans",
+  "model": "Meister Chronoscope",
+  "ref": "027/4120.03",
+  "price": 2290,
+  "tier": 3,
+  "img": "/watches/junghans-meister-chronoscope-027-4120-03.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "junghans-meister-automatic-027-4050-00",
+  "brand": "Junghans",
+  "model": "Meister Automatic",
+  "ref": "027/4050.00",
+  "price": 1295,
+  "tier": 2,
+  "img": "/watches/junghans-meister-automatic-027-4050-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "junghans-form-a-027-4731-00",
+  "brand": "Junghans",
+  "model": "Form A",
+  "ref": "027/4731.00",
+  "price": 1095,
+  "tier": 2,
+  "img": "/watches/junghans-form-a-027-4731-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "junghans-meister-telemeter-027-3380-00",
+  "brand": "Junghans",
+  "model": "Meister Telemeter",
+  "ref": "027/3380.00",
+  "price": 2390,
+  "tier": 3,
+  "img": "/watches/junghans-meister-telemeter-027-3380-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "junghans-max-bill-bauhaus-027-4009-02",
+  "brand": "Junghans",
+  "model": "Max Bill Bauhaus",
+  "ref": "027/4009.02",
+  "price": 1250,
+  "tier": 2,
+  "img": "/watches/junghans-max-bill-bauhaus-027-4009-02.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "junghans-meister-driver-027-4710-00",
+  "brand": "Junghans",
+  "model": "Meister Driver",
+  "ref": "027/4710.00",
+  "price": 1150,
+  "tier": 2,
+  "img": "/watches/junghans-meister-driver-027-4710-00.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "doxa-sub-300-professional-line",
+  "brand": "DOXA",
+  "model": "Sub 300 Professional",
+  "ref": "",
+  "price": 2490,
+  "tier": 3,
+  "img": "/watches/doxa-sub-300-professional-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "doxa-sub-300t-professional-line",
+  "brand": "DOXA",
+  "model": "Sub 300T Professional",
+  "ref": "",
+  "price": 1890,
+  "tier": 2,
+  "img": "/watches/doxa-sub-300t-professional-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "doxa-sub-300-carbon-line",
+  "brand": "DOXA",
+  "model": "Sub 300 Carbon",
+  "ref": "",
+  "price": 3790,
+  "tier": 3,
+  "img": "/watches/doxa-sub-300-carbon-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "doxa-sub-600t-line",
+  "brand": "DOXA",
+  "model": "Sub 600T",
+  "ref": "",
+  "price": 1690,
+  "tier": 2,
+  "img": "/watches/doxa-sub-600t-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "doxa-sub-200-line",
+  "brand": "DOXA",
+  "model": "Sub 200",
+  "ref": "",
+  "price": 1190,
+  "tier": 2,
+  "img": "/watches/doxa-sub-200-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "doxa-sub-300-searambler-line",
+  "brand": "DOXA",
+  "model": "Sub 300 Searambler",
+  "ref": "",
+  "price": 2490,
+  "tier": 3,
+  "img": "/watches/doxa-sub-300-searambler-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "doxa-sub-300t-sharkhunter-line",
+  "brand": "DOXA",
+  "model": "Sub 300T Sharkhunter",
+  "ref": "",
+  "price": 1890,
+  "tier": 2,
+  "img": "/watches/doxa-sub-300t-sharkhunter-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "doxa-sub-750t-line",
+  "brand": "DOXA",
+  "model": "Sub 750T",
+  "ref": "",
+  "price": 2190,
+  "tier": 3,
+  "img": "/watches/doxa-sub-750t-line.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "glashutte-original-panoreserve-1-65-01-23-12-05",
+  "brand": "Glash\u00fctte Original",
+  "model": "PanoReserve",
+  "ref": "1-65-01-23-12-05",
+  "price": 11300,
+  "tier": 4,
+  "img": "/watches/glashutte-original-panoreserve-1-65-01-23-12-05.jpg",
+  "source": "curated-325"
+ },
+ {
+  "id": "christopher-ward-c65-trident-retro-line",
+  "brand": "Christopher Ward",
+  "model": "C65 Trident Retro",
+  "ref": "",
+  "price": 995,
+  "tier": 2,
+  "img": "/watches/christopher-ward-c65-trident-retro-line.jpg",
+  "source": "curated-325"
  }
 ]
