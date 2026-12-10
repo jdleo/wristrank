@@ -134,7 +134,7 @@ export default function Home() {
   const listTotal = listWatches.reduce((t, w) => t + w.price, 0);
   const winner = picked && pair ? pair.find((w) => w.id === picked)! : null;
   const loser = picked && pair ? pair.find((w) => w.id !== picked)! : null;
-  const upset = !!(winner && loser && winner.tier > loser.tier);
+  const upset = !!(winner && loser && winner.tier < loser.tier);
 
   function Card({ w, side }: { w: Watch; side: number }) {
     const isPicked = picked === w.id;
