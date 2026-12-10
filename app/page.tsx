@@ -32,6 +32,20 @@ function freshState(): State {
 function eloOf(s: State, id: string) {
   return s.elo[id] ?? START;
 }
+function preloadPair(p: [Watch, Watch] | null) {
+  if (!p || typeof window === "undefined") return;
+  p.forEach((w) => {
+    const i = new Image();
+    i.src = w.img;
+  });
+}
+function imgRetry(e: React.SyntheticEvent<HTMLImageElement>) {
+  const el = e.currentTarget;
+  if (!el.dataset.r) {
+    el.dataset.r = "1";
+    el.src = el.src + (el.src.includes("?") ? "&" : "?") + "r=1";
+  }
+}
 function pickPair(): [Watch, Watch] {
   const a = ALL[Math.floor(Math.random() * ALL.length)];
   let b = ALL[Math.floor(Math.random() * ALL.length)];
@@ -50,6 +64,7 @@ export default function Home() {
   const [s, setS] = useState<State>(freshState);
   const [loaded, setLoaded] = useState(false);
   const [pair, setPair] = useState<[Watch, Watch] | null>(null);
+  const [upcoming, setUpcoming] = useState<[Watch, Watch] | null>(null);
   const [picked, setPicked] = useState<string | null>(null);
   const [result, setResult] = useState<{ da: number; db: number } | null>(null);
   const [paused, setPaused] = useState(false);
@@ -67,7 +82,13 @@ export default function Home() {
     if (loaded) localStorage.setItem(LS_KEY, JSON.stringify(s));
   }, [s, loaded]);
   useEffect(() => {
-    if (loaded && !pair) setPair(pickPair());
+    if (loaded && !pair) {
+      const p = pickPair();
+      const u = pickPair();
+      setPair(p);
+      setUpcoming(u);
+      preloadPair(u);
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [loaded]);
   useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
@@ -79,7 +100,10 @@ export default function Home() {
   function advance() {
     clearTimer();
     setPaused(false);
-    setPair(pickPair());
+    const u = pickPair();
+    setPair(upcoming ?? u);
+    setUpcoming(u);
+    preloadPair(u);
     setPicked(null);
     setResult(null);
   }
@@ -149,7 +173,7 @@ export default function Home() {
         role="button"
         aria-label="Pick this watch"
       >
-        <div className="ph"><img src={w.img} alt={revealed ? `${w.brand} ${w.model}` : "Mystery watch"} draggable={false} /></div>
+        <div className="ph"><img src={w.img} alt={revealed ? `${w.brand} ${w.model}` : "Mystery watch"} draggable={false} onError={imgRetry} /></div>
         {isPicked && <div className="winner-flag">★ YOUR PICK</div>}
         {revealed && (
           <button className={"heart" + (listed ? " added" : "")} onClick={(e) => onHeart(e, w.id)} aria-label="Toggle on my list">
@@ -219,7 +243,7 @@ export default function Home() {
           {shownRanks.slice(0, 60).map((w, i) => (
             <div className="rank-row" key={w.id}>
               <div className="rk">{i + 1}</div>
-              <img className="thumb" src={w.img} alt="" loading="lazy" />
+              <img className="thumb" src={w.img} alt="" loading="lazy" onError={imgRetry} />
               <div className="info">
                 <div className="b">{w.brand}</div>
                 <div className="m">{w.model}</div>
@@ -256,7 +280,7 @@ export default function Home() {
           ) : (
             listWatches.map((w) => (
               <div className="rank-row" key={w.id}>
-                <img className="thumb" src={w.img} alt="" loading="lazy" />
+                <img className="thumb" src={w.img} alt="" loading="lazy" onError={imgRetry} />
                 <div className="info">
                   <div className="b">{w.brand}</div>
                   <div className="m">{w.model}</div>
