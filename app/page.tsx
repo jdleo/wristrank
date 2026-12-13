@@ -16,6 +16,13 @@ const TIER_NAMES: Record<number, string> = {
   4: "Tier 4 · $6K–15K",
   5: "Tier 5 · Grail $15K+",
 };
+const TIER_SHORT: Record<number, string> = {
+  1: "Under $500",
+  2: "$500–2K",
+  3: "$2K–6K",
+  4: "$6K–15K",
+  5: "$15K+",
+};
 const fmt = (n: number) => "$" + n.toLocaleString("en-US");
 
 type State = {
@@ -24,10 +31,11 @@ type State = {
   games: Record<string, number>;
   votes: number;
   list: string[];
+  ptier: number;
 };
 
 function freshState(): State {
-  return { elo: {}, wins: {}, games: {}, votes: 0, list: [] };
+  return { elo: {}, wins: {}, games: {}, votes: 0, list: [], ptier: 0 };
 }
 function eloOf(s: State, id: string) {
   return s.elo[id] ?? START;
@@ -46,16 +54,55 @@ function imgRetry(e: React.SyntheticEvent<HTMLImageElement>) {
     el.src = el.src + (el.src.includes("?") ? "&" : "?") + "r=1";
   }
 }
-function pickPair(): [Watch, Watch] {
-  const a = ALL[Math.floor(Math.random() * ALL.length)];
-  let b = ALL[Math.floor(Math.random() * ALL.length)];
-  let guard = 0;
-  const crossTier = Math.random() < 0.3;
-  while (b.id === a.id || (!crossTier && Math.abs(b.tier - a.tier) > 1) || (crossTier && b.tier === a.tier)) {
-    b = ALL[Math.floor(Math.random() * ALL.length)];
-    if (++guard > 60) break;
+function weightedPick(items: Watch[], weight: (w: Watch) => number): Watch {
+  let total = 0;
+  for (const w of items) total += weight(w);
+  let r = Math.random() * total;
+  for (const w of items) {
+    r -= weight(w);
+    if (r <= 0) return w;
   }
-  if (b.id === a.id) b = ALL[(ALL.indexOf(a) + 7) % ALL.length];
+  return items[items.length - 1];
+}
+
+// Smart matchmaking: every duel should be in doubt and should sharpen the
+// part of the ranking the user cares about (the top).
+// - Focus watch: weighted toward few games played (uncertain rating) and
+//   toward high current Elo (top-heavy), so leaders get precise fast.
+// - A watch with <4 games is in placement: it duels established anchors at a
+//   ladder target (1500 +/- 150 per net win) to bracket it in a few games.
+// - An established watch duels one of the ~10 closest-Elo watches in the
+//   pool, weighted toward the opponent with fewer games.
+function pickPair(s: State, tier: number): [Watch, Watch] {
+  const pool = tier === 0 ? ALL : ALL.filter((w) => w.tier === tier);
+  const sorted = pool.map((w) => eloOf(s, w.id)).sort((x, y) => x - y);
+  const pct = (e: number) => {
+    let lo = 0, hi = sorted.length;
+    while (lo < hi) {
+      const mid = (lo + hi) >> 1;
+      if (sorted[mid] < e) lo = mid + 1; else hi = mid;
+    }
+    return lo / Math.max(1, sorted.length - 1);
+  };
+  const a = weightedPick(pool, (w) => (1 / ((s.games[w.id] ?? 0) + 3)) * (0.5 + pct(eloOf(s, w.id))));
+  const ga = s.games[a.id] ?? 0;
+  let b: Watch;
+  if (ga < 4) {
+    const wa = s.wins[a.id] ?? 0;
+    const net = wa - (ga - wa);
+    const target = Math.min(2000, Math.max(1000, START + net * 150));
+    const anchors = pool.filter((w) => w.id !== a.id && (s.games[w.id] ?? 0) >= 5);
+    const src = anchors.length >= 8 ? anchors : pool.filter((w) => w.id !== a.id);
+    const byTarget = [...src].sort((x, y) => Math.abs(eloOf(s, x.id) - target) - Math.abs(eloOf(s, y.id) - target));
+    b = byTarget[Math.floor(Math.random() * Math.min(3, byTarget.length))];
+  } else {
+    const near = pool
+      .filter((w) => w.id !== a.id)
+      .sort((x, y) => Math.abs(eloOf(s, x.id) - eloOf(s, a.id)) - Math.abs(eloOf(s, y.id) - eloOf(s, a.id)))
+      .slice(0, 10);
+    b = weightedPick(near, (w) => 1 / ((s.games[w.id] ?? 0) + 3));
+  }
+  if (!b || b.id === a.id) b = pool[(pool.indexOf(a) + 7) % pool.length];
   return [a, b];
 }
 
@@ -83,8 +130,8 @@ export default function Home() {
   }, [s, loaded]);
   useEffect(() => {
     if (loaded && !pair) {
-      const p = pickPair();
-      const u = pickPair();
+      const p = pickPair(s, s.ptier);
+      const u = pickPair(s, s.ptier);
       setPair(p);
       setUpcoming(u);
       preloadPair(u);
@@ -100,12 +147,27 @@ export default function Home() {
   function advance() {
     clearTimer();
     setPaused(false);
-    const u = pickPair();
+    const u = pickPair(s, s.ptier);
     setPair(upcoming ?? u);
     setUpcoming(u);
     preloadPair(u);
     setPicked(null);
     setResult(null);
+  }
+
+  function setPlayTier(t: number) {
+    if (t === s.ptier) return;
+    clearTimer();
+    const ns = { ...s, ptier: t };
+    setS(ns);
+    const p = pickPair(ns, t);
+    const u = pickPair(ns, t);
+    setPair(p);
+    setUpcoming(u);
+    preloadPair(u);
+    setPicked(null);
+    setResult(null);
+    setPaused(false);
   }
 
   function vote(winner: Watch) {
@@ -210,6 +272,12 @@ export default function Home() {
 
       {tab === "play" && (
         <div className="stage">
+          <div className="filters tierbar">
+            <button className={s.ptier === 0 ? "on" : ""} onClick={() => setPlayTier(0)}>All tiers</button>
+            {[1, 2, 3, 4, 5].map((t) => (
+              <button key={t} className={s.ptier === t ? "on" : ""} onClick={() => setPlayTier(t)}>{TIER_SHORT[t]}</button>
+            ))}
+          </div>
           {pair && (
             <div className="duel" key={pair[0].id + "|" + pair[1].id}>
               <Card w={pair[0]} side={0} />
